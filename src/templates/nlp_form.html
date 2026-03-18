@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center mt-5">
+    <div class="col-md-8">
+        <div class="card shadow border-0">
+            <div class="card-header bg-dark text-white text-center">
+                <h3 class="mb-0">Анализ тональности отзыва (Кинопоиск)</h3>
+            </div>
+            <div class="card-body p-4">
+                <form action="/predict" method="post">
+                    <div class="mb-4">
+                        <label for="review_text_from_user" class="form-label">Введите текст вашего отзыва:</label>
+                        <textarea class="form-control" name="review_text_from_user" id="review_text_from_user" rows="3" placeholder="Напишите здесь свой отзыв" required></textarea>
+                    </div>
+                    <p class="form-text">Нейросеть определит, является ли отзыв хорошим или плохим.</p>
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-outline-secondary mt-3">
+                            Проверить тональность
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

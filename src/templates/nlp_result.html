@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center mt-5">
+    <div class="col-md-8">
+        <div class="card shadow border-0">
+            <div class="card-body text-center p-5">
+                <h4 class="text-muted mb-4">Результат</h4>
+
+                <div class="alert alert-{{ class_css }} py-4">
+                    <h1 class="display-4 fw-bold">{{ class }}</h1>
+                    <p class="lead mb-0">Уверенность модели: <strong>{{ confidence }}%</strong></p>
+                </div>
+
+                <div class="mt-4 text-start">
+                    <h6>Ваш текст:</h6>
+                    <blockquote class="blockquote bg-light p-3 border-start border-4">
+                        <p class="small">{{ original_text }}</p>
+                    </blockquote>
+                </div>
+
+                <a href="/" class="btn btn-outline-secondary mt-3">Проверить другой отзыв</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
